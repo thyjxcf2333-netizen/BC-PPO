@@ -1,0 +1,29 @@
+{
+  "synthetic": true,
+  "driver": "stage1 FIFO acceptance",
+  "config": {
+    "name": "S00",
+    "condition": 0,
+    "instance": 0
+  },
+  "config_sha256": "eca0ea0298f4273b2399719de47044066bbafb7e8a3aa005a83886e76dca0950",
+  "seed": 42,
+  "namespace": [
+    42,
+    1,
+    1,
+    0,
+    0
+  ],
+  "streams": {},
+  "instance_sha256": "c45789785ef1aee06e3941654bfc7932eeb5fe3fb4ba7fbc5544c244c30c4a5f",
+  "code_commit": "85a711d8f3bcff8ea28c60e0cde72cfce4f37e5a",
+  "python": "3.11.18",
+  "numpy": "2.2.6",
+  "yaml": "6.0.2",
+  "system": "Windows",
+  "machine": "AMD64",
+  "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "simulation_ns": 607000,
+  "events": 6
+}

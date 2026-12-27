@@ -1,0 +1,122 @@
+[
+  {
+    "task": "AP1",
+    "order": "A",
+    "arrival": 0,
+    "resource": "M1",
+    "kind": "P",
+    "predecessors": [],
+    "ready": 0,
+    "start": 0,
+    "finish": 2,
+    "mean": 2
+  },
+  {
+    "task": "BP1",
+    "order": "B",
+    "arrival": 0,
+    "resource": "M1",
+    "kind": "P",
+    "predecessors": [],
+    "ready": 0,
+    "start": 2,
+    "finish": 5,
+    "mean": 3
+  },
+  {
+    "task": "AC1",
+    "order": "A",
+    "arrival": 0,
+    "resource": "E1",
+    "kind": "C",
+    "predecessors": [
+      "AP1"
+    ],
+    "ready": 2,
+    "start": 2,
+    "finish": 8,
+    "mean": 6
+  },
+  {
+    "task": "CP1",
+    "order": "C",
+    "arrival": 0,
+    "resource": "M1",
+    "kind": "P",
+    "predecessors": [],
+    "ready": 0,
+    "start": 5,
+    "finish": 7,
+    "mean": 2
+  },
+  {
+    "task": "AP2",
+    "order": "A",
+    "arrival": 0,
+    "resource": "M2",
+    "kind": "P",
+    "predecessors": [
+      "AC1"
+    ],
+    "ready": 8,
+    "start": 8,
+    "finish": 10,
+    "mean": 2
+  },
+  {
+    "task": "BC1",
+    "order": "B",
+    "arrival": 0,
+    "resource": "E1",
+    "kind": "C",
+    "predecessors": [
+      "BP1"
+    ],
+    "ready": 5,
+    "start": 8,
+    "finish": 10,
+    "mean": 2
+  },
+  {
+    "task": "BP2",
+    "order": "B",
+    "arrival": 0,
+    "resource": "M2",
+    "kind": "P",
+    "predecessors": [
+      "BC1"
+    ],
+    "ready": 10,
+    "start": 10,
+    "finish": 18,
+    "mean": 8
+  },
+  {
+    "task": "CC1",
+    "order": "C",
+    "arrival": 0,
+    "resource": "E1",
+    "kind": "C",
+    "predecessors": [
+      "CP1"
+    ],
+    "ready": 7,
+    "start": 10,
+    "finish": 13,
+    "mean": 3
+  },
+  {
+    "task": "CP2",
+    "order": "C",
+    "arrival": 0,
+    "resource": "M2",
+    "kind": "P",
+    "predecessors": [
+      "CC1"
+    ],
+    "ready": 13,
+    "start": 18,
+    "finish": 23,
+    "mean": 5
+  }
+]

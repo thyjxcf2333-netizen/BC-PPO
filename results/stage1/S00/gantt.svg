@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="308" viewBox="0 0 880 308">
+<rect width="880" height="308" fill="#fafbf8"/>
+<g font-family="Segoe UI, sans-serif" font-size="14" fill="#243747">
+<text x="30" y="38" font-size="21" font-weight="600">S00 · Synthetic schedule</text>
+<text x="834" y="38" text-anchor="end">FIFO acceptance run</text>
+<path d="M90 67v180" stroke="#dce2e3"/>
+<text x="90" y="270" text-anchor="middle">0</text>
+<path d="M122 67v180" stroke="#dce2e3"/>
+<text x="122" y="270" text-anchor="middle">1</text>
+<path d="M154 67v180" stroke="#dce2e3"/>
+<text x="154" y="270" text-anchor="middle">2</text>
+<path d="M186 67v180" stroke="#dce2e3"/>
+<text x="186" y="270" text-anchor="middle">3</text>
+<path d="M218 67v180" stroke="#dce2e3"/>
+<text x="218" y="270" text-anchor="middle">4</text>
+<path d="M250 67v180" stroke="#dce2e3"/>
+<text x="250" y="270" text-anchor="middle">5</text>
+<path d="M282 67v180" stroke="#dce2e3"/>
+<text x="282" y="270" text-anchor="middle">6</text>
+<path d="M314 67v180" stroke="#dce2e3"/>
+<text x="314" y="270" text-anchor="middle">7</text>
+<path d="M346 67v180" stroke="#dce2e3"/>
+<text x="346" y="270" text-anchor="middle">8</text>
+<path d="M378 67v180" stroke="#dce2e3"/>
+<text x="378" y="270" text-anchor="middle">9</text>
+<path d="M410 67v180" stroke="#dce2e3"/>
+<text x="410" y="270" text-anchor="middle">10</text>
+<path d="M442 67v180" stroke="#dce2e3"/>
+<text x="442" y="270" text-anchor="middle">11</text>
+<path d="M474 67v180" stroke="#dce2e3"/>
+<text x="474" y="270" text-anchor="middle">12</text>
+<path d="M506 67v180" stroke="#dce2e3"/>
+<text x="506" y="270" text-anchor="middle">13</text>
+<path d="M538 67v180" stroke="#dce2e3"/>
+<text x="538" y="270" text-anchor="middle">14</text>
+<path d="M570 67v180" stroke="#dce2e3"/>
+<text x="570" y="270" text-anchor="middle">15</text>
+<path d="M602 67v180" stroke="#dce2e3"/>
+<text x="602" y="270" text-anchor="middle">16</text>
+<path d="M634 67v180" stroke="#dce2e3"/>
+<text x="634" y="270" text-anchor="middle">17</text>
+<path d="M666 67v180" stroke="#dce2e3"/>
+<text x="666" y="270" text-anchor="middle">18</text>
+<path d="M698 67v180" stroke="#dce2e3"/>
+<text x="698" y="270" text-anchor="middle">19</text>
+<path d="M730 67v180" stroke="#dce2e3"/>
+<text x="730" y="270" text-anchor="middle">20</text>
+<path d="M762 67v180" stroke="#dce2e3"/>
+<text x="762" y="270" text-anchor="middle">21</text>
+<path d="M794 67v180" stroke="#dce2e3"/>
+<text x="794" y="270" text-anchor="middle">22</text>
+<path d="M826 67v180" stroke="#dce2e3"/>
+<text x="826" y="270" text-anchor="middle">23</text>
+<text x="33" y="102" font-weight="600">M1</text>
+<text x="33" y="162" font-weight="600">E1</text>
+<text x="33" y="222" font-weight="600">M2</text>
+<rect x="91" y="75" width="62" height="44" rx="4" fill="#0C7465"/>
+<text x="122.0" y="102" text-anchor="middle" fill="white">AP1</text>
+<rect x="155" y="75" width="94" height="44" rx="4" fill="#344F96"/>
+<text x="202.0" y="102" text-anchor="middle" fill="white">BP1</text>
+<rect x="155" y="135" width="190" height="44" rx="4" fill="#0C7465"/>
+<text x="250.0" y="162" text-anchor="middle" fill="white">AC1</text>
+<rect x="251" y="75" width="62" height="44" rx="4" fill="#A64420"/>
+<text x="282.0" y="102" text-anchor="middle" fill="white">CP1</text>
+<rect x="347" y="195" width="62" height="44" rx="4" fill="#0C7465"/>
+<text x="378.0" y="222" text-anchor="middle" fill="white">AP2</text>
+<rect x="347" y="135" width="62" height="44" rx="4" fill="#344F96"/>
+<text x="378.0" y="162" text-anchor="middle" fill="white">BC1</text>
+<rect x="411" y="195" width="254" height="44" rx="4" fill="#344F96"/>
+<text x="538.0" y="222" text-anchor="middle" fill="white">BP2</text>
+<rect x="411" y="135" width="94" height="44" rx="4" fill="#A64420"/>
+<text x="458.0" y="162" text-anchor="middle" fill="white">CC1</text>
+<rect x="667" y="195" width="158" height="44" rx="4" fill="#A64420"/>
+<text x="746.0" y="222" text-anchor="middle" fill="white">CP2</text>
+<text x="458" y="294" text-anchor="middle">Simulation time</text>
+</g></svg>
