@@ -1,0 +1,11 @@
+name: S01
+condition: 101
+instance: 0
+orders: 30
+machines: 4
+devices: 2
+capacity: 2
+cv: 0.2
+rho: 0.8
+topology: serial
+arrival: exponential
