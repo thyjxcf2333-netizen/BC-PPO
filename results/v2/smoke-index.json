@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "Independent",
+    "parameters": 345346,
+    "seed": 42,
+    "events": "2048",
+    "actor_events": "486",
+    "replay_error": "1.1920928955078125e-07",
+    "code": "6caa2e1452c4f36e6dc0a940810d7d8d6d4856fb5ba396e13adbf531071eb792",
+    "best_sha256": "759DD7D0FDA4B9DF84AC30C13B315D5936C4C944C30BE2FFAB8587C834A9CF13"
+  },
+  {
+    "mode": "Lookahead",
+    "parameters": 345346,
+    "seed": 42,
+    "events": "2048",
+    "actor_events": "492",
+    "replay_error": "1.1920928955078125e-07",
+    "code": "6caa2e1452c4f36e6dc0a940810d7d8d6d4856fb5ba396e13adbf531071eb792",
+    "best_sha256": "9C012BE0B0DE928D2FAE20E2D20EA39E618509AE375ABE9FE981B8F15BF4BE64"
+  },
+  {
+    "mode": "BC",
+    "parameters": 345346,
+    "seed": 42,
+    "events": "2048",
+    "actor_events": "492",
+    "replay_error": "2.384185791015625e-07",
+    "code": "6caa2e1452c4f36e6dc0a940810d7d8d6d4856fb5ba396e13adbf531071eb792",
+    "best_sha256": "FF2E6948FAB20C2068A6BDB888D9E9DFA4789B6130CF8B9F46E01FC8B637FCA6"
+  }
+]
