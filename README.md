@@ -1,3 +1,13 @@
+# BC-PPO 第二阶段 · 调度基线与小规模精确 Oracle
+
+[第二阶段开发报告](docs/stage2.md) · [MFT 汇总](results/stage2/data/mft.csv) · [非延迟 Oracle](results/stage2/data/oracle.csv) · [原始数据](results/stage2/data) · [复核日志](results/stage2/audit.txt)
+
+本分支从第一阶段独立开发，沿用 V2 冻结场景。30 个合成开发实例上，SPT 的平均 MFT 最低，为 60.955。四个小规模算例的非延迟最优解已经穷举并通过重放核验。完整测试 57 项通过。尚未进行正式实验。
+
+在 Python 3.11 环境中安装 requirements.lock 后，执行 `python -m scripts.verify_stage2` 即可检查归档数据和搜索证明。
+
+---
+
 # BC-PPO V1.0 · 第一阶段
 
 这是一个固定资源绑定、不可抢占、非延迟派工的离散事件仿真环境。当前结果均来自合成订单。验收脚本只从可见快照按就绪时间和任务 ID 选择任务。未实现正式基线、Oracle、反事实预测或 PPO，未进行训练。

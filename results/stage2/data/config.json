@@ -1,0 +1,1 @@
+{"diagnostic_root":9401,"first_instance":20,"instances_per_template":10,"oracle":{"max_nodes":50000,"max_tasks":28,"seconds":30},"scenario":{"capacity":2,"condition":0,"cv":0.2,"devices":2,"machines":4,"multiplier":2.5,"orders":30,"rho":0.8},"seed":42,"small":{"condition":202,"orders":4},"templates":{"T01":"serial","T02":"branch","T03":"join"}}

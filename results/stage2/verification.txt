@@ -1,0 +1,1 @@
+Independent fresh generation and frozen replay both identical to the initial run (diff -qr, exit 0).

@@ -1,0 +1,35 @@
+Mon Dec 28 12:12:04 PM UTC 2026
+code.tar.gz: OK
+f60c9be52d7c64f87d11a2381bf1fa28ca9ab6e93000215fbb6ca9be10e515db  original.tar.gz
+fix.tar.gz: OK
+.........................................................                [100%]
+57 passed in 1.13s
+Replay verified 10 data files
+Completed 34 cases, 140 episodes, 25665 tasks
+Completed 34 cases, 140 episodes, 25665 tasks
+template,rule,instances,mft
+T01,FIFO,10,75.59944763644964
+T01,SPT,10,72.0318853296163
+T01,MWKR,10,86.9822914357651
+T01,CP,10,86.9822914357651
+T02,FIFO,10,55.40130922173696
+T02,SPT,10,53.572736654034294
+T02,MWKR,10,60.66216661098058
+T02,CP,10,61.180300717189276
+T03,FIFO,10,59.63455947180982
+T03,SPT,10,57.25910253401399
+T03,MWKR,10,64.64358732585191
+T03,CP,10,64.447383385259
+all,FIFO,30,63.54510544333214
+all,SPT,30,60.95457483922153
+all,MWKR,30,70.76268179086586
+all,CP,30,70.86999184607113
+case,sha256,domain,nodes,leaves,stop,exact,verified,optimal_mft
+S00,c45789785ef1aee06e3941654bfc7932eeb5fe3fb4ba7fbc5544c244c30c4a5f,offline_non_delay,40,8,exhausted,True,True,14.666666666666666
+small-T01,02bd146e0df8af2d64eb9e23803a291c459f3a9b5eb86ced81ecededa309a86c,offline_non_delay,54,3,exhausted,True,True,55.34110534354307
+small-T02,e4bcc50e0cd8697d3d641cc7df343b40a4b5805e1a6c55634eb56c942aad5f0a,offline_non_delay,24,1,exhausted,True,True,40.760088720779436
+small-T03,2a5d6415f7de470824fe7155dbd8701d8183fa8db65e8806edf935687fd2020e,offline_non_delay,108,9,exhausted,True,True,54.470204602630176
+Mon Dec 28 12:12:12 PM UTC 2026
+5f69040399342e732c8c905be3b74ef26685a2cd78adafc946c9bb51f8d1efff  result2.tar.xz
+241784 result2.tar.xz
+SUCCESS

@@ -1,0 +1,7 @@
+S00 verified nodes 40 leaves 8 MFT 14.666666666666666
+small-T01 verified nodes 54 leaves 3 MFT 55.34110534354307
+small-T02 verified nodes 24 leaves 1 MFT 40.760088720779436
+small-T03 verified nodes 108 leaves 9 MFT 54.470204602630176
+Verified 34 instances, 140 episodes and all MFT means
+.........................................................                [100%]
+57 passed in 1.02s

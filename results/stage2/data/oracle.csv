@@ -1,0 +1,5 @@
+case,sha256,domain,nodes,leaves,stop,exact,verified,optimal_mft
+S00,c45789785ef1aee06e3941654bfc7932eeb5fe3fb4ba7fbc5544c244c30c4a5f,offline_non_delay,40,8,exhausted,True,True,14.666666666666666
+small-T01,02bd146e0df8af2d64eb9e23803a291c459f3a9b5eb86ced81ecededa309a86c,offline_non_delay,54,3,exhausted,True,True,55.34110534354307
+small-T02,e4bcc50e0cd8697d3d641cc7df343b40a4b5805e1a6c55634eb56c942aad5f0a,offline_non_delay,24,1,exhausted,True,True,40.760088720779436
+small-T03,2a5d6415f7de470824fe7155dbd8701d8183fa8db65e8806edf935687fd2020e,offline_non_delay,108,9,exhausted,True,True,54.470204602630176

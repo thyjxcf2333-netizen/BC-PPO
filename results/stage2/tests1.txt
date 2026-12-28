@@ -1,0 +1,10 @@
+..........................F..............................                [100%]
+=================================== FAILURES ===================================
+____________________ test_independent_permutation_reference ____________________
+tests/test_stage2_oracle.py:44: in test_independent_permutation_reference
+    assert verify(case, proof).get_metrics()["mft"] == min(expected) == 2.5
+E   assert 5.0 == 2.5
+E    +  where 5.0 = min([5.0, 5.25, 5.25, 5.25, 5.5, 5.75, ...])
+=========================== short test summary info ============================
+FAILED tests/test_stage2_oracle.py::test_independent_permutation_reference - ...
+1 failed, 56 passed in 1.09s

@@ -26,3 +26,6 @@ dist/
 !results/stage1/S0[01]/decision_metrics.csv
 !results/stage1/S0[01]/episode_metrics.csv
 !results/stage1/S00/gantt.svg
+!results/stage2/*.txt
+!results/stage2/data/*.json
+!results/stage2/data/*.csv
