@@ -33,3 +33,5 @@ dist/
 !results/v2/*.csv
 !results/v2/*.json
 !results/v2/*.svg
+!results/v2/paired/*.csv
+!results/v2/paired/manifest.json

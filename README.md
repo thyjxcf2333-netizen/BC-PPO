@@ -1,3 +1,13 @@
+# BC-PPO V2.0 · 开发实验
+
+本分支实现了固定资源绑定的事件级 PPO、三种预测特征消融和五个规则基线。当前结果来自合成订单和单个训练种子 42。正式训练与正式测试仍待批准。
+
+[开发结果与复现步骤](docs/v2/dev-evaluation.md) · [逐实例结果](results/v2/paired) · [算法说明](docs/v2/01_Algorithm_Spec.md) · [实验方案](docs/v2/02_Experiment_Protocol.md) · [回归与冒烟测试](docs/v2/smoke.md)
+
+![三组模型在 90 个固定合成实例上的验证曲线](results/v2/validation.svg)
+
+---
+
 # BC-PPO V1.0 · 第一阶段
 
 这是一个固定资源绑定、不可抢占、非延迟派工的离散事件仿真环境。当前结果均来自合成订单。验收脚本只从可见快照按就绪时间和任务 ID 选择任务。未实现正式基线、Oracle、反事实预测或 PPO，未进行训练。

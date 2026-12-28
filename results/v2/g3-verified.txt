@@ -1,0 +1,10 @@
+FIFO rows=60 elapsed_s=0.918 predictor_s=0.000
+SPT rows=60 elapsed_s=0.909 predictor_s=0.000
+MWKR rows=60 elapsed_s=0.981 predictor_s=0.000
+CriticalPath rows=60 elapsed_s=0.994 predictor_s=0.000
+GreedyQO rows=60 elapsed_s=1.205 predictor_s=0.292
+Independent rows=60 elapsed_s=1.825 predictor_s=0.000
+Lookahead rows=60 elapsed_s=2.205 predictor_s=0.348
+BC rows=60 elapsed_s=2.159 predictor_s=0.348
+Verified 480 records, 60 instances and both summary tables.
+No diagnostic overlap with logged training or validation instances.

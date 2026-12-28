@@ -1,0 +1,69 @@
+{
+  "runs": {
+    "Independent": {
+      "episodes": 6312,
+      "events": 1000000,
+      "params": 345346,
+      "best_event": 600064,
+      "best_mft": 66.09718569912307,
+      "final_mft": 71.54953589649561,
+      "validations": 20,
+      "actor_events": 240789,
+      "prediction_s": 0.0,
+      "forecasts": 0,
+      "max_replay_error": 7.021427154541016e-05
+    },
+    "Lookahead": {
+      "episodes": 6315,
+      "events": 1000000,
+      "params": 345346,
+      "best_event": 251904,
+      "best_mft": 64.98664246990182,
+      "final_mft": 67.97792050444697,
+      "validations": 20,
+      "actor_events": 238104,
+      "prediction_s": 125.64563509999999,
+      "forecasts": 723070,
+      "max_replay_error": 4.4226646423339844e-05
+    },
+    "BC": {
+      "episodes": 6310,
+      "events": 1000000,
+      "params": 345346,
+      "best_event": 550912,
+      "best_mft": 64.60223848183799,
+      "final_mft": 66.32754963846139,
+      "validations": 20,
+      "actor_events": 238183,
+      "prediction_s": 125.9764407,
+      "forecasts": 711012,
+      "max_replay_error": 4.410743713378906e-05
+    }
+  },
+  "sha256": {
+    "Independent/manifest.json": "4cc1b09625cce305b0642aac39f5a3923864597f930c6cd1e7345bfdf3bf53c7",
+    "Independent/completed.json": "a8eff0c3893b7a0ced1865e5b9588d8a44e2af1819564bb3d24886ad2a7be0ed",
+    "Independent/training.csv": "d1ed6a6fbb6954569ec3761e95a16702eb435554f6cff9578a000a601480372a",
+    "Independent/episodes.csv": "7ab94ddf179bccbc281688bc73a62c084fc40f03833283646b908bad294f0999",
+    "Independent/validation.csv": "0aae10f84a45b54a70c171b427e0903037487451500dabd487000426e3c96c7f",
+    "Independent/final.pt": "439e2bbbb959d5474261bb4b18bd889320416f5ca65d1e7573e24ae1a2e6f8cf",
+    "Independent/latest.pt": "3db2e1147e879d3b0b00e2617328fd931454aff72e0f3bdd9864e57bbe6ee578",
+    "Independent/best.pt": "4df82f9ae919ff6e3f047db5ed9315899a2e3cb11105243081eca435b56cd234",
+    "Lookahead/manifest.json": "f48a5b213ea816c88f2090cbdb086cd6601c1843ede9495679bb065d37bfbfeb",
+    "Lookahead/completed.json": "83bf10821b6c2181ecc0e9e1059c87732afcc24dac6a5c7de6de81e615e106e3",
+    "Lookahead/training.csv": "86d3eaf398c2868fca93e787768fe652d8f2944a003035cd07581acdd0f714af",
+    "Lookahead/episodes.csv": "a3d5123cdab02423a1360d07409d1231489a0a8ef6b3957626c82bd974380e55",
+    "Lookahead/validation.csv": "f9e6e3c035210f67f50e072a9e4b3b52d0646b7d1006f8b628e74e768c74e4da",
+    "Lookahead/final.pt": "8494bd66bf26ac9aa8db63d5dc15c16ad4597b65ceab141117eda1518e77777f",
+    "Lookahead/latest.pt": "cee8685942c4835453058943386fc635f8147203ca8aa8149508ba9051b89111",
+    "Lookahead/best.pt": "62c8d2d8e49f79e748ce973d61ff26d6a622944e6d9a45f8dc04b17b694ae276",
+    "BC/manifest.json": "79974e375fc1d056ecd02ecaee2c59758729f148b5782a4754da9dfc26daa0fd",
+    "BC/completed.json": "c8520df29c55c52a279ce76571114ec0c51ecf7aae8b1d140032f441bbf7b711",
+    "BC/training.csv": "ee4f7c70e3bc72c27688fe564bad890267ae65b71e786cafb23301846d783a03",
+    "BC/episodes.csv": "e41a03fdf3abcc6ddc04bb582d1630685da1523120b0c231bb04197120c8d812",
+    "BC/validation.csv": "ee2bb2a1824b235da55a2238be67d1de193302bba14a3b1c154b2ab569f0f705",
+    "BC/final.pt": "4d2ad6f6ce93adafed02c7a6cec608d34aad10143a3cd99c7038b98ae6776f75",
+    "BC/latest.pt": "bcc9e12e645b19bea4b91f1fcfdbb3e6a7d9748ebdc91147bd1d5f6f9a02f1ad",
+    "BC/best.pt": "6add3759c48f19f7e03de9516a2e6568a7cde3ddb31d5efaa0d44d6a94db16ba"
+  }
+}
