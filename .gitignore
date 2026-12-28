@@ -26,3 +26,10 @@ dist/
 !results/stage1/S0[01]/decision_metrics.csv
 !results/stage1/S0[01]/episode_metrics.csv
 !results/stage1/S00/gantt.svg
+.venv-v2/
+!configs/v2/*.yaml
+!requirements-v2.lock
+!results/v2/*.txt
+!results/v2/*.csv
+!results/v2/*.json
+!results/v2/*.svg

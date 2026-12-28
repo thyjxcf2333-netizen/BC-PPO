@@ -1,0 +1,30 @@
+scenario:
+  orders: 30
+  machines: 4
+  devices: 2
+  capacity: 2
+  multiplier: 2.5
+  cv: 0.2
+  rho: 0.8
+  condition: 0
+seed: 42
+ppo:
+  lr: 0.0003
+  gamma: 1.0
+  gae_lambda: 0.95
+  clip: 0.2
+  entropy: 0.01
+  value: 0.5
+  grad_norm: 0.5
+  rollout: 2048
+  minibatch: 256
+  epochs: 10
+smoke_events: 2048
+dev_events: 1000000
+validation_interval: 50000
+validation_per_topology: 30
+diagnostic_per_topology: 20
+bootstrap: 10000
+bootstrap_seed: 9401
+normalization_episodes: 6
+threads: 1
