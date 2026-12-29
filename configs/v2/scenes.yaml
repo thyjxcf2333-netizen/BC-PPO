@@ -1,0 +1,13 @@
+root: 9402
+instances: 30
+period: 80
+high_duration: 40
+high_factor: 1.6
+low_factor: 0.4
+scenes:
+  S1:  {orders: 30, multiplier: 2.5, rho: 0.8, alternate: false, mixed: false, burst: false, cv: 0.2}
+  S1a: {orders: 60, multiplier: 2.5, rho: 0.8, alternate: false, mixed: false, burst: false, cv: 0.2}
+  S2:  {orders: 60, multiplier: 2.3, rho: 0.9, alternate: true,  mixed: false, burst: false, cv: 0.2}
+  S3:  {orders: 60, multiplier: 2.3, rho: 0.9, alternate: true,  mixed: true,  burst: false, cv: 0.2}
+  S4:  {orders: 60, multiplier: 2.3, rho: 0.9, alternate: true,  mixed: true,  burst: true,  cv: 0.2}
+  S5:  {orders: 60, multiplier: 2.3, rho: 0.9, alternate: true,  mixed: true,  burst: true,  cv: 0.5}

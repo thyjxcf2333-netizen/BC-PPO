@@ -1,3 +1,11 @@
+# BC-PPO · 六场景竞争诊断
+
+[场景对比与验收报告](docs/v2/scene-diagnostics.md) · [统计汇总](results/scenes/summary.csv) · [原始数据](results/scenes) · [配置](configs/v2/scenes.yaml)
+
+已完成 360 个合成开发回合。S5 的总竞争占比达到要求，但 FIFO 和 GreedyQO 的双域同时竞争均为 0%，未达到 5% 的目标。当前分支只开展场景诊断，未启动训练。
+
+---
+
 # BC-PPO V2.0 · 开发实验
 
 本分支实现了固定资源绑定的事件级 PPO、三种预测特征消融和五个规则基线。当前结果来自合成订单和单个训练种子 42。正式训练与正式测试仍待批准。
