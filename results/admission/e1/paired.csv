@@ -1,0 +1,10 @@
+pair,first,second,miss_delta,lo,hi
+E1-1a,constant,low_var,0.0,-0.075,0.075
+E1-1b,constant,independent,0.225,0.1,0.35
+E1-2a,chain,fork,-0.025,-0.1,0.05
+E1-2b,chain,mixed,0.075,-0.05,0.2
+E1-3,light_data,heavy_data,0.2,0.05,0.375
+E1-4a,independent,restricted,0.425,0.3,0.55
+E1-4b,independent,unreachable,0.75,0.625,0.875
+E1-5,independent,correlated,-0.15,-0.275,-0.05
+load,light_load,heavy_load,0.7166666666666667,0.5833333333333333,0.8166666666666667

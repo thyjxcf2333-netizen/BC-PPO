@@ -1,0 +1,1 @@
+[('constant', 4), ('low_var', 4), ('independent', 4), ('correlated', 4), ('chain', 4), ('fork', 4), ('mixed', 4), ('light_data', 4), ('heavy_data', 4), ('restricted', 4), ('unreachable', 4), ('light_load', 2), ('heavy_load', 6)]

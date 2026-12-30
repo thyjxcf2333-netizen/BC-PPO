@@ -1,0 +1,177 @@
+{
+  "stage": "B",
+  "base": "11c28e1383eef1fdea331fdaee5e3fc717eb168d",
+  "seed": 42,
+  "synthetic": true,
+  "python": "3.11.15",
+  "machine": "x86_64",
+  "system": "Linux",
+  "numpy": "2.2.6",
+  "yaml": "6.0.2",
+  "config": {
+    "purpose": "stage-B-synthetic-E1",
+    "seed": 42,
+    "blocks": 10,
+    "calibration_blocks": 512,
+    "samples": 32,
+    "bootstrap": 10000,
+    "step_s": 1,
+    "window_steps": 10,
+    "persistence": 0.8,
+    "common_probability": 0.8,
+    "amplitudes": {
+      "constant": 0.0,
+      "low": 0.25,
+      "independent": 0.8,
+      "correlated": 0.8
+    },
+    "nodes": [
+      {
+        "node_id": "D",
+        "role": "device",
+        "effective_capacity_cycles_per_s": 4,
+        "reserved_capacity_cycles_per_s": 1,
+        "link_bytes_per_s": 8,
+        "latency_s": 0.25
+      },
+      {
+        "node_id": "E",
+        "role": "edge",
+        "effective_capacity_cycles_per_s": 7,
+        "reserved_capacity_cycles_per_s": 2,
+        "link_bytes_per_s": 12,
+        "latency_s": 0.125
+      },
+      {
+        "node_id": "M",
+        "role": "manager",
+        "effective_capacity_cycles_per_s": 100
+      }
+    ],
+    "default": {
+      "supply": "independent",
+      "jobs": 4,
+      "dag": "mix",
+      "binding": "flexible",
+      "edge_bytes": 2,
+      "reachable": true
+    },
+    "conditions": {
+      "constant": {
+        "supply": "constant"
+      },
+      "low_var": {
+        "supply": "low"
+      },
+      "independent": {},
+      "correlated": {
+        "supply": "correlated"
+      },
+      "chain": {
+        "dag": "chain",
+        "edge_bytes": 0
+      },
+      "fork": {
+        "dag": "fork",
+        "edge_bytes": 0
+      },
+      "mixed": {
+        "dag": "mixed",
+        "edge_bytes": 0
+      },
+      "light_data": {
+        "dag": "chain",
+        "binding": "alternate",
+        "edge_bytes": 1
+      },
+      "heavy_data": {
+        "dag": "chain",
+        "binding": "alternate",
+        "edge_bytes": 12
+      },
+      "restricted": {
+        "binding": "alternate"
+      },
+      "unreachable": {
+        "reachable": false
+      },
+      "light_load": {
+        "jobs": 2
+      },
+      "heavy_load": {
+        "jobs": 6
+      }
+    },
+    "pairs": {
+      "E1-1a": [
+        "constant",
+        "low_var"
+      ],
+      "E1-1b": [
+        "constant",
+        "independent"
+      ],
+      "E1-2a": [
+        "chain",
+        "fork"
+      ],
+      "E1-2b": [
+        "chain",
+        "mixed"
+      ],
+      "E1-3": [
+        "light_data",
+        "heavy_data"
+      ],
+      "E1-4a": [
+        "independent",
+        "restricted"
+      ],
+      "E1-4b": [
+        "independent",
+        "unreachable"
+      ],
+      "E1-5": [
+        "independent",
+        "correlated"
+      ],
+      "load": [
+        "light_load",
+        "heavy_load"
+      ]
+    }
+  },
+  "sources": {
+    "admission/__init__.py": "3359c9df20b34dcb5dfbfcac9fed1d41a99f34c6a1de0dfdb32a7d6319d59fdc",
+    "admission/e1.py": "241660585d377a2a285555fcfd5dd82f38c9cb6e0922ba0852fd499eaa4ed4b0",
+    "admission/e1_cases.py": "b4b4086498b1af356b4dcc6a7518c3addb6a6a0f4bd15924f680760387cc6b85",
+    "admission/e1_summary.py": "41a19b2c93203902d8c22ffc114dbc28b93058c9ab61914c9759922dad21bbc3",
+    "admission/entities.py": "7595c0819c27780f8b8be5a771568f3ad661f90a8c151112d1ba5b95245b4763",
+    "admission/events.py": "9c1899daac039ba8c04df7ab4a63b058a84f3973b166e67a3f813514b3f21f02",
+    "admission/experiments.py": "5d28f0e5dc59601919ebb522b7051ee943c956f2bb896afb770323eeeec1775c",
+    "admission/feasibility.py": "66c2ae2b4b361a484c617a34b3d27299afe51d094c84c7f2dcd12d97d0b737ce",
+    "admission/generator.py": "04de41b79b4ebfb9f6048c23f2705d4b3bb5a7785e2b5141792fd8322cea2b9e",
+    "admission/metrics.py": "9def878d2cfe10d017b4d74dc67d96b76b7d9535139caa7bc6bf3336531b131f",
+    "admission/observation.py": "d66f2059b1035947f81a4e2abb263147db3d04b88ae96e7ca4437b4417cf3883",
+    "admission/scheduler.py": "20ba4734e7aa0afbe1178e830acefa62ca329822dc63cad1684a8e981aef7d17",
+    "admission/simulator.py": "ffa1a1342a637b83f11795dbd59a3434ea0eebdf47f764ca346bc6e30970f1c2",
+    "admission/supply.py": "e4703167294a39fcb2a3a18b3ceee910725460f0869e95ceb30892bb738e5ef0",
+    "configs/admission/e1.yaml": "37e7e93f37ca2ae960c996dfcc40847fcaaede144f9f1b103b3f7e71972e1552",
+    "environment/events.py": "648aba0473412e8bc03da3d2020148594d2eb26ce07dbc7e7c0623f5e12f270d"
+  },
+  "files": {
+    "blocks.csv": "1c41ee11d84f4b83999e1f1211ef3db312fcfb5c638d862f3c467a1dd5a3465d",
+    "calibration.csv": "940314d7a9c52ac5164374bec17331131b66cfe8cf1d9cfe2cca93d91d43fd34",
+    "forecast_deltas.csv": "b7df6240d41f7fc108321d749a2cb1260b07a33ed568dd776e69d916df54accb",
+    "forecasts.csv": "92edf90d1d21a47692ea64013df75c711d5961686310df86d4ea9175b2fea61a",
+    "inputs.jsonl.xz": "29799d1b7d31db319887ca445bc2588a6dc916ce8a3bfa9d484ad3ddc070808b",
+    "paired.csv": "863b1c8167da4be879d1e27d45d5a255c0528f405520cd85e6e710884973e94b",
+    "requests.csv": "ffa4323df1d7627b398a06b16c0b056ee05f532b3fe6acdc7a6ecae365218cf0",
+    "scenarios.jsonl.xz": "968a6ecc72da861f6c75ae8b3d91b8ef822b9602908c5d9712c7431151d66da1",
+    "scores.csv": "23ef9283ccf43269ab7705a7da33f640dc4e0fec26da30b187aa651b4bafb2df",
+    "summary.csv": "0f4ad61035e05c11403a9cf760bb1aaf726126275d516901835ef30fb3291397"
+  },
+  "blocks": 130,
+  "original_requests": 520,
+  "forecasts": 390
+}
