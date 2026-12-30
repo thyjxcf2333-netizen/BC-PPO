@@ -1,0 +1,41 @@
+purpose: stage-B-synthetic-E1
+seed: 42
+blocks: 10
+calibration_blocks: 512
+samples: 32
+bootstrap: 10000
+step_s: 1
+window_steps: 10
+persistence: 0.8
+common_probability: 0.8
+amplitudes: {constant: 0.0, low: 0.25, independent: 0.8, correlated: 0.8}
+nodes:
+  - {node_id: D, role: device, effective_capacity_cycles_per_s: 4, reserved_capacity_cycles_per_s: 1, link_bytes_per_s: 8, latency_s: 0.25}
+  - {node_id: E, role: edge, effective_capacity_cycles_per_s: 7, reserved_capacity_cycles_per_s: 2, link_bytes_per_s: 12, latency_s: 0.125}
+  - {node_id: M, role: manager, effective_capacity_cycles_per_s: 100}
+# All other fields inherit the default. A block shares exogenous work and supply draws.
+default: {supply: independent, jobs: 4, dag: mix, binding: flexible, edge_bytes: 2, reachable: true}
+conditions:
+  constant: {supply: constant}
+  low_var: {supply: low}
+  independent: {}
+  correlated: {supply: correlated}
+  chain: {dag: chain, edge_bytes: 0}
+  fork: {dag: fork, edge_bytes: 0}
+  mixed: {dag: mixed, edge_bytes: 0}
+  light_data: {dag: chain, binding: alternate, edge_bytes: 1}
+  heavy_data: {dag: chain, binding: alternate, edge_bytes: 12}
+  restricted: {binding: alternate}
+  unreachable: {reachable: false}
+  light_load: {jobs: 2}
+  heavy_load: {jobs: 6}
+pairs:
+  E1-1a: [constant, low_var]
+  E1-1b: [constant, independent]
+  E1-2a: [chain, fork]
+  E1-2b: [chain, mixed]
+  E1-3: [light_data, heavy_data]
+  E1-4a: [independent, restricted]
+  E1-4b: [independent, unreachable]
+  E1-5: [independent, correlated]
+  load: [light_load, heavy_load]
