@@ -1,0 +1,11 @@
+unit delivered 1 / 1 used_cycles 2.0 bytes 0.0
+drop delivered 0 / 1 used_cycles 1.5 bytes 0.0
+chain delivered 0 / 1 used_cycles 3.0 bytes 0.0
+parallel delivered 1 / 1 used_cycles 4.0 bytes 0.0
+both delivered 1 / 2 used_cycles 2.0 bytes 0.0
+reject_B delivered 1 / 2 used_cycles 2.0 bytes 0.0
+reject_A delivered 1 / 2 used_cycles 2.0 bytes 0.0
+reject_all delivered 0 / 2 used_cycles 0.0 bytes 0.0
+remote delivered 1 / 1 used_cycles 4.0 bytes 3.0
+invalid delivered 0 / 1 used_cycles 2.0 bytes 0.0
+synthetic delivered 0 / 6 used_cycles 64.69068910076149 bytes 50.80494458755387

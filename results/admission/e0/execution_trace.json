@@ -1,0 +1,2391 @@
+{
+  "both": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "B",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "B",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "delivered",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "timeout",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 2.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "A",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "A",
+        "remaining_cycles": 2.0,
+        "request_id": "B",
+        "result_version": 0,
+        "start_s": null,
+        "state": "timeout",
+        "task_id": "x",
+        "valid": false
+      }
+    ]
+  },
+  "chain": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 2.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 2.0
+      },
+      {
+        "kind": "started",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 3.0
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 3.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "B",
+        "remaining_cycles": 1.0,
+        "request_id": "R",
+        "result_version": 0,
+        "start_s": 2.0,
+        "state": "timeout",
+        "task_id": "y",
+        "valid": false
+      }
+    ]
+  },
+  "drop": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 1,
+        "task_id": "",
+        "time_s": 1.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 2.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "A",
+        "remaining_cycles": 0.5,
+        "request_id": "R",
+        "result_version": 0,
+        "start_s": 0.0,
+        "state": "timeout",
+        "task_id": "x",
+        "valid": false
+      }
+    ]
+  },
+  "invalid": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": false,
+        "version": 1
+      },
+      {
+        "kind": "exception",
+        "reason": "invalid_result",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 2.0
+      },
+      {
+        "kind": "failed",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 7.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "failed",
+        "task_id": "x",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": null,
+        "remaining_cycles": 2.0,
+        "request_id": "R",
+        "result_version": 0,
+        "start_s": null,
+        "state": "failed",
+        "task_id": "y",
+        "valid": false
+      }
+    ]
+  },
+  "parallel": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "result",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "delivered",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 3.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 2.0,
+        "node_id": "B",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "y",
+        "valid": true
+      }
+    ]
+  },
+  "reject_A": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "rejected",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "B",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "B",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "B",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "B",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "delivered",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 2.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "B",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      }
+    ]
+  },
+  "reject_B": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "rejected",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "A",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "delivered",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 2.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "A",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      }
+    ]
+  },
+  "reject_all": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "rejected",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "rejected",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "A",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "B",
+        "task_id": "",
+        "time_s": 2.0
+      }
+    ],
+    "tasks": []
+  },
+  "remote": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 2.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 2.0
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "A",
+          "B"
+        ],
+        "purpose": "dependency:x",
+        "request_id": "R",
+        "size_bytes": 2,
+        "task_id": "y",
+        "time_s": 2.0
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "A",
+          "B"
+        ],
+        "purpose": "dependency:x",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 4.0
+      },
+      {
+        "kind": "started",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 4.0
+      },
+      {
+        "kind": "result",
+        "node_id": "B",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 6.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "B"
+        ],
+        "purpose": "delivery",
+        "request_id": "R",
+        "size_bytes": 1,
+        "task_id": "y",
+        "time_s": 6.0
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "B"
+        ],
+        "purpose": "delivery",
+        "request_id": "R",
+        "task_id": "y",
+        "time_s": 7.0
+      },
+      {
+        "kind": "delivered",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 7.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 7.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 6.0,
+        "node_id": "B",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 4.0,
+        "state": "completed",
+        "task_id": "y",
+        "valid": true
+      }
+    ]
+  },
+  "synthetic": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R0",
+        "task_id": "",
+        "time_s": 2.4273374831936647
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R0",
+        "task_id": "",
+        "time_s": 2.4273374831936647
+      },
+      {
+        "kind": "ready",
+        "request_id": "R0",
+        "task_id": "0",
+        "time_s": 2.4273374831936647
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R0",
+        "task_id": "0",
+        "time_s": 2.4273374831936647
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R0",
+        "size_bytes": 4,
+        "task_id": "0",
+        "time_s": 2.4273374831936647
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R0",
+        "task_id": "0",
+        "time_s": 2.885670816526998
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R0",
+        "task_id": "0",
+        "time_s": 2.885670816526998
+      },
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 1,
+        "task_id": "",
+        "time_s": 3.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R1",
+        "task_id": "",
+        "time_s": 3.9000462048804185
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R1",
+        "task_id": "",
+        "time_s": 3.9000462048804185
+      },
+      {
+        "kind": "ready",
+        "request_id": "R1",
+        "task_id": "0",
+        "time_s": 3.9000462048804185
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "0",
+        "time_s": 3.9000462048804185
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R1",
+        "size_bytes": 1,
+        "task_id": "0",
+        "time_s": 3.9000462048804185
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R1",
+        "task_id": "0",
+        "time_s": 4.108379538213752
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R0",
+        "task_id": "0",
+        "time_s": 4.42835408263499,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R0",
+        "task_id": "1",
+        "time_s": 4.42835408263499
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "0",
+        "time_s": 4.42835408263499
+      },
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 2,
+        "task_id": "",
+        "time_s": 5.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R2",
+        "task_id": "",
+        "time_s": 6.392330944991318
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R2",
+        "task_id": "",
+        "time_s": 6.392330944991318
+      },
+      {
+        "kind": "ready",
+        "request_id": "R2",
+        "task_id": "0",
+        "time_s": 6.392330944991318
+      },
+      {
+        "kind": "ready",
+        "request_id": "R2",
+        "task_id": "1",
+        "time_s": 6.392330944991318
+      },
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 3,
+        "task_id": "",
+        "time_s": 7.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R0",
+        "task_id": "1",
+        "time_s": 7.0
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R0",
+        "size_bytes": 5,
+        "task_id": "1",
+        "time_s": 7.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "0",
+        "time_s": 7.0
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R2",
+        "size_bytes": 1,
+        "task_id": "0",
+        "time_s": 7.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "1",
+        "time_s": 7.0
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R2",
+        "size_bytes": 2,
+        "task_id": "1",
+        "time_s": 7.0
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R2",
+        "task_id": "0",
+        "time_s": 7.208333333333333
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R2",
+        "task_id": "1",
+        "time_s": 7.291666666666667
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "0",
+        "time_s": 7.485670816526998,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R1",
+        "task_id": "1",
+        "time_s": 7.485670816526998
+      },
+      {
+        "kind": "ready",
+        "request_id": "R1",
+        "task_id": "2",
+        "time_s": 7.485670816526998
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "1",
+        "time_s": 7.485670816526998
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "2",
+        "time_s": 7.485670816526998
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "0",
+        "time_s": 7.485670816526998
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "0",
+        "time_s": 7.685670816526998,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R2",
+        "task_id": "2",
+        "time_s": 7.685670816526998
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "2",
+        "time_s": 7.685670816526998
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "1",
+        "time_s": 7.685670816526998
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R0",
+        "task_id": "1",
+        "time_s": 7.875
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R0",
+        "task_id": "1",
+        "time_s": 7.875
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "1",
+        "time_s": 8.085670816526997,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "1",
+        "time_s": 8.085670816526997
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R0",
+        "task_id": "",
+        "time_s": 8.427337483193664
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R0",
+        "task_id": "",
+        "time_s": 8.427337483193664
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R3",
+        "task_id": "",
+        "time_s": 9.188172564186155
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R3",
+        "task_id": "",
+        "time_s": 9.188172564186155
+      },
+      {
+        "kind": "ready",
+        "request_id": "R3",
+        "task_id": "0",
+        "time_s": 9.188172564186155
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R3",
+        "task_id": "0",
+        "time_s": 9.188172564186155
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "D"
+        ],
+        "purpose": "input",
+        "request_id": "R3",
+        "size_bytes": 4,
+        "task_id": "0",
+        "time_s": 9.188172564186155
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "1",
+        "time_s": 9.285670816526999,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R1",
+        "task_id": "2",
+        "time_s": 9.285670816526999
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R1",
+        "task_id": "",
+        "time_s": 9.900046204880418
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R1",
+        "task_id": "",
+        "time_s": 9.900046204880418
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "2",
+        "time_s": 9.900046204880418
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "D"
+        ],
+        "purpose": "input",
+        "request_id": "R3",
+        "task_id": "0",
+        "time_s": 9.938172564186155
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R3",
+        "task_id": "0",
+        "time_s": 9.938172564186155
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R4",
+        "task_id": "",
+        "time_s": 10.199007613340964
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R4",
+        "task_id": "",
+        "time_s": 10.199007613340964
+      },
+      {
+        "kind": "ready",
+        "request_id": "R4",
+        "task_id": "0",
+        "time_s": 10.199007613340964
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "0",
+        "time_s": 10.199007613340964
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R4",
+        "size_bytes": 3,
+        "task_id": "0",
+        "time_s": 10.199007613340964
+      },
+      {
+        "kind": "result",
+        "node_id": "D",
+        "request_id": "R3",
+        "task_id": "0",
+        "time_s": 10.271505897519488,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R3",
+        "task_id": "1",
+        "time_s": 10.271505897519488
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R3",
+        "task_id": "1",
+        "time_s": 10.271505897519488
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "D",
+          "E"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R3",
+        "size_bytes": 3,
+        "task_id": "1",
+        "time_s": 10.271505897519488
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R2",
+        "task_id": "2",
+        "time_s": 10.500046204880418,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R2",
+        "task_id": "3",
+        "time_s": 10.500046204880418
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R2",
+        "task_id": "3",
+        "time_s": 10.500046204880418
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:1",
+        "request_id": "R2",
+        "size_bytes": 5,
+        "task_id": "3",
+        "time_s": 10.500046204880418
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:2",
+        "request_id": "R2",
+        "size_bytes": 5,
+        "task_id": "3",
+        "time_s": 10.500046204880418
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R4",
+        "task_id": "0",
+        "time_s": 10.574007613340964
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "0",
+        "time_s": 10.574007613340964
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "D",
+          "E"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R3",
+        "task_id": "1",
+        "time_s": 10.896505897519488
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R5",
+        "task_id": "",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R5",
+        "task_id": "",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "ready",
+        "request_id": "R5",
+        "task_id": "0",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "ready",
+        "request_id": "R5",
+        "task_id": "1",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R5",
+        "task_id": "0",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R5",
+        "size_bytes": 2,
+        "task_id": "0",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "1",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "D"
+        ],
+        "purpose": "input",
+        "request_id": "R5",
+        "size_bytes": 4,
+        "task_id": "1",
+        "time_s": 10.9932132869531
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E"
+        ],
+        "purpose": "input",
+        "request_id": "R5",
+        "task_id": "0",
+        "time_s": 11.284879953619766
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:1",
+        "request_id": "R2",
+        "task_id": "3",
+        "time_s": 11.375046204880418
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:2",
+        "request_id": "R2",
+        "task_id": "3",
+        "time_s": 11.375046204880418
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R2",
+        "task_id": "3",
+        "time_s": 11.375046204880418
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "D"
+        ],
+        "purpose": "input",
+        "request_id": "R5",
+        "task_id": "1",
+        "time_s": 11.7432132869531
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "0",
+        "time_s": 11.774007613340965,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R4",
+        "task_id": "1",
+        "time_s": 11.774007613340965
+      },
+      {
+        "kind": "ready",
+        "request_id": "R4",
+        "task_id": "2",
+        "time_s": 11.774007613340965
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "1",
+        "time_s": 11.774007613340965
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R4",
+        "task_id": "2",
+        "time_s": 11.774007613340965
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R4",
+        "size_bytes": 4,
+        "task_id": "2",
+        "time_s": 11.774007613340965
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R3",
+        "task_id": "1",
+        "time_s": 11.774007613340965
+      },
+      {
+        "kind": "result",
+        "node_id": "D",
+        "request_id": "R2",
+        "task_id": "3",
+        "time_s": 12.041712871547084,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "D"
+        ],
+        "purpose": "delivery",
+        "request_id": "R2",
+        "size_bytes": 2,
+        "task_id": "3",
+        "time_s": 12.041712871547084
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "1",
+        "time_s": 12.041712871547084
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R2",
+        "task_id": "",
+        "time_s": 12.392330944991318
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R2",
+        "task_id": "",
+        "time_s": 12.392330944991318
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R4",
+        "task_id": "2",
+        "time_s": 12.524007613340965
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R3",
+        "task_id": "1",
+        "time_s": 12.574007613340964,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R3",
+        "task_id": "2",
+        "time_s": 12.574007613340964
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R3",
+        "task_id": "2",
+        "time_s": 12.574007613340964
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R5",
+        "task_id": "0",
+        "time_s": 12.574007613340964
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R5",
+        "task_id": "0",
+        "time_s": 13.574007613340964,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R5",
+        "task_id": "2",
+        "time_s": 13.574007613340964
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "2",
+        "time_s": 13.574007613340964
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R5",
+        "size_bytes": 3,
+        "task_id": "2",
+        "time_s": 13.574007613340964
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "1",
+        "time_s": 13.574007613340964
+      },
+      {
+        "kind": "result",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "1",
+        "time_s": 14.041712871547084,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R4",
+        "task_id": "2",
+        "time_s": 14.041712871547084
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "E",
+          "D"
+        ],
+        "purpose": "dependency:0",
+        "request_id": "R5",
+        "task_id": "2",
+        "time_s": 14.199007613340964
+      },
+      {
+        "kind": "result",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "1",
+        "time_s": 14.574007613340964,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R3",
+        "task_id": "2",
+        "time_s": 14.574007613340964
+      },
+      {
+        "kind": "result",
+        "node_id": "D",
+        "request_id": "R4",
+        "task_id": "2",
+        "time_s": 15.041712871547084,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R4",
+        "task_id": "3",
+        "time_s": 15.041712871547084
+      },
+      {
+        "kind": "assigned",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "3",
+        "time_s": 15.041712871547084
+      },
+      {
+        "kind": "transfer_started",
+        "nodes": [
+          "D",
+          "E"
+        ],
+        "purpose": "dependency:2",
+        "request_id": "R4",
+        "size_bytes": 4,
+        "task_id": "3",
+        "time_s": 15.041712871547084
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "2",
+        "time_s": 15.041712871547084
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R3",
+        "task_id": "",
+        "time_s": 15.188172564186155
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R3",
+        "task_id": "",
+        "time_s": 15.188172564186155
+      },
+      {
+        "kind": "transfer_finished",
+        "nodes": [
+          "D",
+          "E"
+        ],
+        "purpose": "dependency:2",
+        "request_id": "R4",
+        "task_id": "3",
+        "time_s": 15.791712871547084
+      },
+      {
+        "kind": "started",
+        "node_id": "E",
+        "request_id": "R4",
+        "task_id": "3",
+        "time_s": 15.791712871547084
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R4",
+        "task_id": "",
+        "time_s": 16.199007613340964
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R4",
+        "task_id": "",
+        "time_s": 16.199007613340964
+      },
+      {
+        "kind": "result",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "2",
+        "time_s": 16.70837953821375,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "ready",
+        "request_id": "R5",
+        "task_id": "3",
+        "time_s": 16.70837953821375
+      },
+      {
+        "kind": "assigned",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "3",
+        "time_s": 16.70837953821375
+      },
+      {
+        "kind": "started",
+        "node_id": "D",
+        "request_id": "R5",
+        "task_id": "3",
+        "time_s": 16.70837953821375
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R5",
+        "task_id": "",
+        "time_s": 16.9932132869531
+      },
+      {
+        "kind": "timeout",
+        "request_id": "R5",
+        "task_id": "",
+        "time_s": 16.9932132869531
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 4.42835408263499,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R0",
+        "result_version": 1,
+        "start_s": 2.885670816526998,
+        "state": "completed",
+        "task_id": "0",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "D",
+        "remaining_cycles": 2.342987550419008,
+        "request_id": "R0",
+        "result_version": 0,
+        "start_s": 7.875,
+        "state": "timeout",
+        "task_id": "1",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": null,
+        "remaining_cycles": 5.0,
+        "request_id": "R0",
+        "result_version": 0,
+        "start_s": null,
+        "state": "timeout",
+        "task_id": "2",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": null,
+        "remaining_cycles": 2.0,
+        "request_id": "R0",
+        "result_version": 0,
+        "start_s": null,
+        "state": "timeout",
+        "task_id": "3",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 7.485670816526998,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R1",
+        "result_version": 1,
+        "start_s": 4.42835408263499,
+        "state": "completed",
+        "task_id": "0",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 9.285670816526999,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R1",
+        "result_version": 1,
+        "start_s": 8.085670816526997,
+        "state": "completed",
+        "task_id": "1",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "E",
+        "remaining_cycles": 2.9281230582329,
+        "request_id": "R1",
+        "result_version": 0,
+        "start_s": 9.285670816526999,
+        "state": "timeout",
+        "task_id": "2",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": null,
+        "remaining_cycles": 1.0,
+        "request_id": "R1",
+        "result_version": 0,
+        "start_s": null,
+        "state": "timeout",
+        "task_id": "3",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 7.685670816526998,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R2",
+        "result_version": 1,
+        "start_s": 7.485670816526998,
+        "state": "completed",
+        "task_id": "0",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 8.085670816526997,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R2",
+        "result_version": 1,
+        "start_s": 7.685670816526998,
+        "state": "completed",
+        "task_id": "1",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 10.500046204880418,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R2",
+        "result_version": 1,
+        "start_s": 9.900046204880418,
+        "state": "completed",
+        "task_id": "2",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 12.041712871547084,
+        "node_id": "D",
+        "remaining_cycles": 0.0,
+        "request_id": "R2",
+        "result_version": 1,
+        "start_s": 11.375046204880418,
+        "state": "completed",
+        "task_id": "3",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 10.271505897519488,
+        "node_id": "D",
+        "remaining_cycles": 0.0,
+        "request_id": "R3",
+        "result_version": 1,
+        "start_s": 9.938172564186155,
+        "state": "completed",
+        "task_id": "0",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 12.574007613340964,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R3",
+        "result_version": 1,
+        "start_s": 11.774007613340965,
+        "state": "completed",
+        "task_id": "1",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "E",
+        "remaining_cycles": 0.929175245774045,
+        "request_id": "R3",
+        "result_version": 0,
+        "start_s": 14.574007613340964,
+        "state": "timeout",
+        "task_id": "2",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": null,
+        "remaining_cycles": 6.0,
+        "request_id": "R3",
+        "result_version": 0,
+        "start_s": null,
+        "state": "timeout",
+        "task_id": "3",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 11.774007613340965,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R4",
+        "result_version": 1,
+        "start_s": 10.574007613340964,
+        "state": "completed",
+        "task_id": "0",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 14.574007613340964,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R4",
+        "result_version": 1,
+        "start_s": 13.574007613340964,
+        "state": "completed",
+        "task_id": "1",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 15.041712871547084,
+        "node_id": "D",
+        "remaining_cycles": 0.0,
+        "request_id": "R4",
+        "result_version": 1,
+        "start_s": 14.041712871547084,
+        "state": "completed",
+        "task_id": "2",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "E",
+        "remaining_cycles": 1.9635262910306033,
+        "request_id": "R4",
+        "result_version": 0,
+        "start_s": 15.791712871547084,
+        "state": "timeout",
+        "task_id": "3",
+        "valid": false
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 13.574007613340964,
+        "node_id": "E",
+        "remaining_cycles": 0.0,
+        "request_id": "R5",
+        "result_version": 1,
+        "start_s": 12.574007613340964,
+        "state": "completed",
+        "task_id": "0",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 14.041712871547084,
+        "node_id": "D",
+        "remaining_cycles": 0.0,
+        "request_id": "R5",
+        "result_version": 1,
+        "start_s": 12.041712871547084,
+        "state": "completed",
+        "task_id": "1",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": 16.70837953821375,
+        "node_id": "D",
+        "remaining_cycles": 0.0,
+        "request_id": "R5",
+        "result_version": 1,
+        "start_s": 15.041712871547084,
+        "state": "completed",
+        "task_id": "2",
+        "valid": true
+      },
+      {
+        "attempt_id": 1,
+        "delivered": false,
+        "finish_s": null,
+        "node_id": "D",
+        "remaining_cycles": 2.145498753781954,
+        "request_id": "R5",
+        "result_version": 0,
+        "start_s": 16.70837953821375,
+        "state": "timeout",
+        "task_id": "3",
+        "valid": false
+      }
+    ]
+  },
+  "unit": {
+    "events": [
+      {
+        "kind": "resource_report",
+        "request_id": "",
+        "sample": 0,
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "arrival",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "accepted",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 0.0
+      },
+      {
+        "kind": "ready",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "assigned",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "started",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 0.0
+      },
+      {
+        "kind": "result",
+        "node_id": "A",
+        "request_id": "R",
+        "task_id": "x",
+        "time_s": 2.0,
+        "valid": true,
+        "version": 1
+      },
+      {
+        "kind": "delivered",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 2.0
+      },
+      {
+        "kind": "deadline",
+        "request_id": "R",
+        "task_id": "",
+        "time_s": 2.0
+      }
+    ],
+    "tasks": [
+      {
+        "attempt_id": 1,
+        "delivered": true,
+        "finish_s": 2.0,
+        "node_id": "A",
+        "remaining_cycles": 0.0,
+        "request_id": "R",
+        "result_version": 1,
+        "start_s": 0.0,
+        "state": "completed",
+        "task_id": "x",
+        "valid": true
+      }
+    ]
+  }
+}

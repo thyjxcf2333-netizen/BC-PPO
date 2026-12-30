@@ -1,0 +1,100 @@
+{
+  "architecture": "x86_64",
+  "cases": {
+    "both": {
+      "instance_sha256": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+      "reject_ids": []
+    },
+    "chain": {
+      "instance_sha256": "76d5c2175cef006283df6851f18a5d97a2007079b936bbe7d94478f02fb700c2",
+      "reject_ids": []
+    },
+    "drop": {
+      "instance_sha256": "cfb74612b9be7f84a656c4902f56374cc66ebdf37d5684707f7857b25840246c",
+      "reject_ids": []
+    },
+    "invalid": {
+      "instance_sha256": "8ecc612e6f8a5ff32458bf8f641e6e5ac7ef7b389b2baab1c5c8403d544b4c2e",
+      "reject_ids": []
+    },
+    "parallel": {
+      "instance_sha256": "982ba184bbe334a13b5b5819e20356da829a32e3abb8875b8bfc212a3eb4c548",
+      "reject_ids": []
+    },
+    "reject_A": {
+      "instance_sha256": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+      "reject_ids": [
+        "A"
+      ]
+    },
+    "reject_B": {
+      "instance_sha256": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+      "reject_ids": [
+        "B"
+      ]
+    },
+    "reject_all": {
+      "instance_sha256": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+      "reject_ids": [
+        "A",
+        "B"
+      ]
+    },
+    "remote": {
+      "instance_sha256": "ef911bd3fbc31868f26a9ad500e0beb764a4549a849ed3e7779c9a03d6d01d55",
+      "reject_ids": []
+    },
+    "synthetic": {
+      "instance_sha256": "e902e2d67dd5bc7ee81e313fbcbc414c3b13684ebd3739a3510a21a0bbc9173d",
+      "reject_ids": []
+    },
+    "unit": {
+      "instance_sha256": "f110c65cf0b09e5e5b2a4931d23785928225344f20fa72fb0c46a841ffab1ff9",
+      "reject_ids": []
+    }
+  },
+  "commit": "62bdbe2f5c820ed0c4b038c3c71e23fb3405bfcb",
+  "config_sha256": "5c1ffdc90c9f1a37ca0422633394b5999fbe9d6d290e12a4d399b748053b29a1",
+  "device": "cpu",
+  "files": {
+    "config.json": "144c14c2017d419e02649532674ad2f1418993b0c28af4d62f53fcf1b717ea0a",
+    "decision_timing.csv": "1cbed250e7650df377adc52a92447df8f818b9345ae63aef45611ef4d0a359f4",
+    "decisions.csv": "c6884007cc27a4e55c8ee62b05ac3440c8cdfa7916f0612bf629c9ff4c8e2071",
+    "episode_metrics.csv": "2e786942149c8c883015e1e8af2ada073b1f1f39cbde9b7c218dfdbadc43a43a",
+    "execution_trace.json": "321ca66e5b373dec8938b1800d464598e3e64d3374154c8e7cff34aadb692daf",
+    "instance-both.json": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+    "instance-chain.json": "76d5c2175cef006283df6851f18a5d97a2007079b936bbe7d94478f02fb700c2",
+    "instance-drop.json": "cfb74612b9be7f84a656c4902f56374cc66ebdf37d5684707f7857b25840246c",
+    "instance-invalid.json": "8ecc612e6f8a5ff32458bf8f641e6e5ac7ef7b389b2baab1c5c8403d544b4c2e",
+    "instance-parallel.json": "982ba184bbe334a13b5b5819e20356da829a32e3abb8875b8bfc212a3eb4c548",
+    "instance-reject_A.json": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+    "instance-reject_B.json": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+    "instance-reject_all.json": "bbfa6286d6040040a4859421243ec7db73b2f1a8abe4bb62b3536a176512d6ec",
+    "instance-remote.json": "ef911bd3fbc31868f26a9ad500e0beb764a4549a849ed3e7779c9a03d6d01d55",
+    "instance-synthetic.json": "e902e2d67dd5bc7ee81e313fbcbc414c3b13684ebd3739a3510a21a0bbc9173d",
+    "instance-unit.json": "f110c65cf0b09e5e5b2a4931d23785928225344f20fa72fb0c46a841ffab1ff9",
+    "requests.csv": "56a807e35fb053cefe8543dc21ca94f4647d5f218776ec8a32e90df7622fe53c",
+    "resource_ledger.csv": "69c00177dc1bcdcf72f0bf4348fd168dfa838faa0be1ad963a2c71f1ae624cc2"
+  },
+  "numpy": "2.2.6",
+  "policy": "E0-fixed-v1",
+  "purpose": "synthetic E0 correctness only",
+  "python": "3.11.15",
+  "scheduler": "eft-fifo-reservations-1",
+  "seed": 42,
+  "sources": {
+    "admission/__init__.py": "3359c9df20b34dcb5dfbfcac9fed1d41a99f34c6a1de0dfdb32a7d6319d59fdc",
+    "admission/entities.py": "7595c0819c27780f8b8be5a771568f3ad661f90a8c151112d1ba5b95245b4763",
+    "admission/events.py": "9c1899daac039ba8c04df7ab4a63b058a84f3973b166e67a3f813514b3f21f02",
+    "admission/experiments.py": "5d28f0e5dc59601919ebb522b7051ee943c956f2bb896afb770323eeeec1775c",
+    "admission/generator.py": "04de41b79b4ebfb9f6048c23f2705d4b3bb5a7785e2b5141792fd8322cea2b9e",
+    "admission/metrics.py": "9def878d2cfe10d017b4d74dc67d96b76b7d9535139caa7bc6bf3336531b131f",
+    "admission/observation.py": "d66f2059b1035947f81a4e2abb263147db3d04b88ae96e7ca4437b4417cf3883",
+    "admission/scheduler.py": "20ba4734e7aa0afbe1178e830acefa62ca329822dc63cad1684a8e981aef7d17",
+    "admission/simulator.py": "ffa1a1342a637b83f11795dbd59a3434ea0eebdf47f764ca346bc6e30970f1c2",
+    "environment/events.py": "648aba0473412e8bc03da3d2020148594d2eb26ce07dbc7e7c0623f5e12f270d"
+  },
+  "stage": "A",
+  "system": "Linux",
+  "yaml": "6.0.2"
+}

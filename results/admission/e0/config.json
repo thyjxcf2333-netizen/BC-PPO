@@ -1,0 +1,62 @@
+{
+  "arrival_window_s": 12,
+  "deadline": "deliver_then_expire",
+  "decision_delay_s": 0,
+  "fixture_count": 6,
+  "node_execution": "single_non_migrating_fifo",
+  "purpose": "synthetic_environment_checks_only",
+  "relative_deadline_s": 6,
+  "reports": [
+    {
+      "device_cycles_per_s": 4,
+      "edge_cycles_per_s": 7,
+      "edge_reachable": true,
+      "time_s": 0
+    },
+    {
+      "device_cycles_per_s": 1,
+      "edge_cycles_per_s": 3,
+      "edge_reachable": true,
+      "time_s": 3
+    },
+    {
+      "device_cycles_per_s": 4,
+      "edge_cycles_per_s": 7,
+      "edge_reachable": false,
+      "time_s": 5
+    },
+    {
+      "device_cycles_per_s": 4,
+      "edge_cycles_per_s": 7,
+      "edge_reachable": true,
+      "time_s": 7
+    }
+  ],
+  "resource_window": "zero_to_max_of_window_and_last_deadline",
+  "seed": 42,
+  "synthetic_nodes": [
+    {
+      "effective_capacity_cycles_per_s": 4,
+      "latency_s": 0.25,
+      "link_bytes_per_s": 8,
+      "node_id": "D",
+      "reserved_capacity_cycles_per_s": 1,
+      "role": "device"
+    },
+    {
+      "effective_capacity_cycles_per_s": 7,
+      "latency_s": 0.125,
+      "link_bytes_per_s": 12,
+      "node_id": "E",
+      "reserved_capacity_cycles_per_s": 2,
+      "role": "edge"
+    },
+    {
+      "effective_capacity_cycles_per_s": 100,
+      "node_id": "M",
+      "role": "manager"
+    }
+  ],
+  "time": "exact_decimal_rational",
+  "transfer": "independent_concurrent_full_rate_no_shared_queue"
+}
