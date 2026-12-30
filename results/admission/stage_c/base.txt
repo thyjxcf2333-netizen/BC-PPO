@@ -1,0 +1,27 @@
+
+==================================== ERRORS ====================================
+__________________ ERROR collecting tests/test_environment.py __________________
+ImportError while importing test module '~/BC-PPO/admission-c-2e9e4c8-dev/work/tests/test_environment.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_environment.py:13: in <module>
+    from scripts.acceptance import dispatch, run
+E   ModuleNotFoundError: No module named 'scripts'
+____________________ ERROR collecting tests/test_replay.py _____________________
+ImportError while importing test module '~/BC-PPO/admission-c-2e9e4c8-dev/work/tests/test_replay.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../../.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/importlib/__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_replay.py:12: in <module>
+    from scripts.acceptance import dispatch, run
+E   ModuleNotFoundError: No module named 'scripts'
+=========================== short test summary info ============================
+ERROR tests/test_environment.py
+ERROR tests/test_replay.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 0.18s

@@ -32,3 +32,5 @@ dist/
 !results/admission/**/*.txt
 !results/admission/e1/*.xz
 !results/admission/e1/*.log
+!results/admission/stage_c/*.xz
+!results/admission/stage_c/*.log

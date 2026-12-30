@@ -1,0 +1,76 @@
+{
+  "base": "2e9e4c894d4ced0a3dcf1493a32ce2829032a96e",
+  "synthetic": true,
+  "config": {
+    "purpose": "stage-C-synthetic-validation",
+    "seed": 42,
+    "blocks": 10,
+    "jobs": 6,
+    "regimes": [
+      "low",
+      "independent"
+    ],
+    "loads": [
+      0.4,
+      0.8,
+      1.2
+    ],
+    "jitter_fraction": 0.15,
+    "slack_s": [
+      5,
+      7,
+      6
+    ],
+    "delays_s": [
+      0,
+      0.25
+    ],
+    "limits": {
+      "samples": 32,
+      "alpha": 0.05,
+      "new": 0.35,
+      "damage": 0.2,
+      "warning": 0.45,
+      "budget_ms": 5000
+    },
+    "bootstrap": 10000
+  },
+  "python": "3.11.15",
+  "numpy": "2.2.6",
+  "yaml": "6.0.2",
+  "instances": 60,
+  "episodes": 120,
+  "decisions": 720,
+  "pairs": 23040,
+  "sources": {
+    "admission/__init__.py": "3359c9df20b34dcb5dfbfcac9fed1d41a99f34c6a1de0dfdb32a7d6319d59fdc",
+    "admission/continuation.py": "64546dadc736084bf4c2f1f2d28f7a1dc9c88a71f8fda31e2c2c833b8a0b1504",
+    "admission/e1.py": "241660585d377a2a285555fcfd5dd82f38c9cb6e0922ba0852fd499eaa4ed4b0",
+    "admission/e1_cases.py": "b4b4086498b1af356b4dcc6a7518c3addb6a6a0f4bd15924f680760387cc6b85",
+    "admission/e1_summary.py": "41a19b2c93203902d8c22ffc114dbc28b93058c9ab61914c9759922dad21bbc3",
+    "admission/entities.py": "7595c0819c27780f8b8be5a771568f3ad661f90a8c151112d1ba5b95245b4763",
+    "admission/events.py": "fb97dab56de3302dc450497cec81353c84fbf19a908e811f33b08aa241c6bce6",
+    "admission/experiments.py": "5d28f0e5dc59601919ebb522b7051ee943c956f2bb896afb770323eeeec1775c",
+    "admission/feasibility.py": "66c2ae2b4b361a484c617a34b3d27299afe51d094c84c7f2dcd12d97d0b737ce",
+    "admission/generator.py": "04de41b79b4ebfb9f6048c23f2705d4b3bb5a7785e2b5141792fd8322cea2b9e",
+    "admission/metrics.py": "9def878d2cfe10d017b4d74dc67d96b76b7d9535139caa7bc6bf3336531b131f",
+    "admission/observation.py": "0ee84345210543051b78e32e182671f66776f919e25994bc4f9109604c641299",
+    "admission/risk.py": "cb4ece739bcba6c02910df09ec288daf6214b25f0f8f81f418e99a972b3a6074",
+    "admission/rolling.py": "77a2b4c482354752fe487bee22542aea70d5273b1d139ca1591196185e0e170d",
+    "admission/scheduler.py": "20ba4734e7aa0afbe1178e830acefa62ca329822dc63cad1684a8e981aef7d17",
+    "admission/simulator.py": "ded142e9b4e034b6893cc150fa2cba890bab2d7b1de5ed92330a6deb1c19f989",
+    "admission/stage_c.py": "701782b1780e7989b9a7393ec5845bafdf4260657dc51d05e4b3e4218371d6b5",
+    "admission/supply.py": "e4703167294a39fcb2a3a18b3ceee910725460f0869e95ceb30892bb738e5ef0",
+    "configs/admission/stage_c.yaml": "024879b40800787c67fb0b1e54b44edba1a56c438e4a41e4bd23ed3bede54022",
+    "configs/admission/e1.yaml": "37e7e93f37ca2ae960c996dfcc40847fcaaede144f9f1b103b3f7e71972e1552",
+    "environment/events.py": "648aba0473412e8bc03da3d2020148594d2eb26ce07dbc7e7c0623f5e12f270d",
+    "tests/admission/test_stage_c.py": "9e4775847b6aec24bf0a680b33fba4e1bc11615d0566b77867e0b31cb6c5204d"
+  },
+  "files": {
+    "blocks.csv": "1e57a19823ae8f3f80646ca46891efd4927c5e7e3925f82e4baba308e272585b",
+    "decisions.jsonl.xz": "e93dcc0284e9ba5bb81d107a8135a037fc580a760095f65f7b63544b46e05745",
+    "inputs.jsonl.xz": "b33c93fc0ac9e0864724ebe5f616ae5f59865ede548be295713688b2cf9faff1",
+    "summary.csv": "c63447656fe6091b8db764538fca63c54ca4a806a7bf2a160e027f6b66e54de5",
+    "timing.csv": "a7d1c139085ec808380512f630d5629464c21377eebd8b3ddc8d37df6faab69e"
+  }
+}

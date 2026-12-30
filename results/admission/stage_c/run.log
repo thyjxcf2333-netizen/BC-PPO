@@ -1,0 +1,49 @@
+10 of 120
+20 of 120
+30 of 120
+40 of 120
+50 of 120
+60 of 120
+70 of 120
+concurrent.futures.process._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "~/BC-PPO/admission-c-2e9e4c8-dev/work/admission/stage_c.py", line 57, in evaluate
+    check(scores["safe_cycles"] == ref["safe_cycles"] and scores["original"] == ref["original"],
+  File "~/BC-PPO/admission-c-2e9e4c8-dev/work/admission/entities.py", line 11, in check
+    raise ValueError(message)
+ValueError: unmatched control
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "~/BC-PPO/admission-c-2e9e4c8-dev/work/admission/stage_c.py", line 169, in <module>
+    run(args.out, args.workers, args.replay)
+  File "~/BC-PPO/admission-c-2e9e4c8-dev/work/admission/stage_c.py", line 134, in run
+    for row, times, decisions in pool.map(evaluate, jobs):
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: unmatched control

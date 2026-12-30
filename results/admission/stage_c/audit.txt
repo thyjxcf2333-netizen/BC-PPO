@@ -1,0 +1,19 @@
+ledger float gaps 1 max 5.684341886080802e-14
+PASS 720 decisions 23040 pairs
+delay 0 reasons (overlap) {'g': 34, 'q1': 41, 'nonpositive_gain': 36, 'candidate_risk': 89, 'q0': 13}
+pool=1 86 backoff 92
+accepted True local gains {1: 233, 0: 6}
+new predicted/realized 0.010198744769874478 0.02092050209205021
+incumbent exposures 98 harm predicted/realized 0.0 1 0.01020408163265306
+accepted False local gains {1: 53, 0: 65, -1: 3}
+new predicted/realized 0.3853305785123967 0.4049586776859504
+incumbent exposures 88 harm predicted/realized 0.29438920454545453 22 0.25
+delay 0.25 reasons (overlap) {'candidate_risk': 104, 'nonpositive_gain': 33, 'g': 33, 'q1': 42, 'q0': 12}
+pool=1 86 backoff 92
+accepted True local gains {1: 222, 0: 5}
+new predicted/realized 0.011013215859030838 0.013215859030837005
+incumbent exposures 101 harm predicted/realized 0.0 2 0.019801980198019802
+accepted False local gains {0: 76, 1: 53, -1: 4}
+new predicted/realized 0.4029605263157895 0.45112781954887216
+incumbent exposures 93 harm predicted/realized 0.28897849462365593 24 0.25806451612903225
+median ms {'forecast': 0.77, 'screening': 9.679, 'reject': 21.078, 'accept': 48.309, 'summary': 0.03, 'total': 79.324}

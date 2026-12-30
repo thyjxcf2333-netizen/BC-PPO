@@ -1,0 +1,17 @@
+........................................................................ [ 72%]
+FF..........................                                             [100%]
+=================================== FAILURES ===================================
+____________________ test_future_invisible_and_replay[low] _____________________
+tests/admission/test_stage_c.py:114: in test_future_invisible_and_replay
+    assert first.arrival_s < 1
+E   AssertionError: assert 1.04267 < 1
+E    +  where 1.04267 = ServiceRequest(request_id='R00', arrival_s=1.04267, deadline_s=6.04267, tasks=(ComputeTask(task_id='0', predecessors=(...,), work_cycles=5, compatible_node_ids=('D', 'E'), input_bytes=0, output_bytes=2, edge_bytes=(2,))), output_ids=('3',)).arrival_s
+________________ test_future_invisible_and_replay[independent] _________________
+tests/admission/test_stage_c.py:114: in test_future_invisible_and_replay
+    assert first.arrival_s < 1
+E   AssertionError: assert 1.04267 < 1
+E    +  where 1.04267 = ServiceRequest(request_id='R00', arrival_s=1.04267, deadline_s=6.04267, tasks=(ComputeTask(task_id='0', predecessors=(...,), work_cycles=5, compatible_node_ids=('D', 'E'), input_bytes=0, output_bytes=2, edge_bytes=(2,))), output_ids=('3',)).arrival_s
+=========================== short test summary info ============================
+FAILED tests/admission/test_stage_c.py::test_future_invisible_and_replay[low]
+FAILED tests/admission/test_stage_c.py::test_future_invisible_and_replay[independent]
+2 failed, 98 passed in 4.35s
