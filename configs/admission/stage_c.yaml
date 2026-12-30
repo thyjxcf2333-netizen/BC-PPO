@@ -1,0 +1,18 @@
+purpose: stage-C-synthetic-validation
+seed: 42
+blocks: 10
+jobs: 6
+regimes: [low, independent]
+# Mean interarrival time = 16 / (8 * nominal offered load).
+loads: [0.4, 0.8, 1.2]
+jitter_fraction: 0.15
+slack_s: [5, 7, 6]
+delays_s: [0, 0.25]
+limits:
+  samples: 32
+  alpha: 0.05
+  new: 0.35
+  damage: 0.20
+  warning: 0.45
+  budget_ms: 5000
+bootstrap: 10000

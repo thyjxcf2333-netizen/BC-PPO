@@ -1,5 +1,6 @@
 """A whitelist of frozen values. No private simulator reference or future reports."""
 from dataclasses import dataclass
+from fractions import Fraction
 from .entities import CapacityTrace, ComputeNode, ComputeTask
 
 
@@ -17,6 +18,10 @@ class TaskView:
     result_version: int
     valid: bool
     delivered: bool
+    remaining_exact: Fraction
+    attempt_id: int
+    start_s: float | None
+    finish_s: float | None
 
     @property
     def key(self):
@@ -35,6 +40,15 @@ class Feedback:
 
 
 @dataclass(frozen=True)
+class TransferView:
+    key: tuple[str, str]
+    kind: str
+    ends: tuple[str, ...]
+    remaining: Fraction
+    latency: Fraction
+
+
+@dataclass(frozen=True)
 class Snapshot:
     time_s: float
     nodes: tuple[ComputeNode, ...]
@@ -42,6 +56,8 @@ class Snapshot:
     queues: tuple[tuple[str, tuple[tuple[str, str], ...]], ...]
     history: tuple[CapacityTrace, ...]
     feedback: tuple[Feedback, ...]
+    transfers: tuple[TransferView, ...]
+    release_delay: Fraction
 
 
 @dataclass(frozen=True)

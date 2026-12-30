@@ -6,7 +6,7 @@ from time import perf_counter_ns
 
 from .entities import AdmissionDecision, ExecutionRecord, ResourceLedger, check, exact
 from .events import calendar
-from .observation import Snapshot, TaskView, Assignment, Feedback
+from .observation import Snapshot, TaskView, Assignment, Feedback, TransferView
 from .scheduler import dispatch, inputs, link
 
 
@@ -25,7 +25,9 @@ def admit(snapshot, new_request):
 
 
 class Simulator:
-    def __init__(self, instance):
+    def __init__(self, instance, *, release_delay_s=0):
+        self.release_delay = exact(release_delay_s)
+        check(self.release_delay >= 0, "negative release delay")
         self._instance = instance
         self._requests = {r.request_id: r for r in instance.requests}
         self._tasks = {(r.request_id, t.task_id): t for r in instance.requests for t in r.tasks}
@@ -68,10 +70,13 @@ class Simulator:
                 delay = max(delay, float(x.latency+x.remaining/speed) if speed else inf)
             views.append(TaskView(key[0], r.arrival_s, r.deadline_s, self._tasks[key],
                                   key[1] in r.output_ids, rec.state, float(rec.remaining_cycles),
-                                  rec.node_id, delay, rec.result_version, rec.valid, rec.delivered))
+                                  rec.node_id, delay, rec.result_version, rec.valid, rec.delivered,
+                                  rec.remaining_cycles, rec.attempt_id, rec.start_s, rec.finish_s))
         return Snapshot(float(self.now), tuple(self.nodes[k] for k in sorted(self.nodes)),
                         tuple(views), tuple((k, tuple(q)) for k, q in sorted(self.queues.items())),
-                        tuple(self.history), tuple(self.feedback))
+                        tuple(self.history), tuple(self.feedback),
+                        tuple(TransferView(t.key, t.kind, t.ends, t.remaining, t.latency)
+                              for t in self.transfers), self.release_delay)
 
     def _close(self, rid, outcome):
         self.status[rid] = outcome
@@ -111,7 +116,10 @@ class Simulator:
         self.status[rid] = "accepted"
         self._log("accepted", (rid, ""))
         for t in r.tasks:
-            self.records[rid, t.task_id] = ExecutionRecord(rid, t.task_id, exact(t.work_cycles))
+            rec = ExecutionRecord(rid, t.task_id, exact(t.work_cycles))
+            if self.release_delay:
+                rec.state = "held"
+            self.records[rid, t.task_id] = rec
         self._ready()
 
     def _transfer(self, key, kind, ends, size):
@@ -233,7 +241,10 @@ class Simulator:
     def run(self, policy=admit, scheduler=dispatch):
         check(not self._used, "use a fresh simulator for each replay")
         self._used = True
-        for time, batch in calendar(self._instance, self.horizon):
+        return self._execute(calendar(self._instance, self.horizon, self.release_delay), policy, scheduler)
+
+    def _execute(self, batches, policy, scheduler):
+        for time, batch in batches:
             while self.now < time:
                 self._advance(self._next(time))
                 self._settle()
@@ -250,6 +261,13 @@ class Simulator:
                     self.nodes = {n.node_id: n for n in sample.nodes}
                     self.history.append(sample)
                     self._log("resource_report", sample=int(e.key))
+            for e in batch:
+                if e.kind == "release" and self.status[e.key] == "accepted":
+                    for key, rec in self.records.items():
+                        if key[0] == e.key and rec.state == "held":
+                            rec.state = "pending"
+                    self._log("released", (e.key, ""))
+                    self._ready()
             for rid in sorted(e.key for e in batch if e.kind == "arrival"):
                 self._arrive(rid, policy)
             self._dispatch(scheduler)

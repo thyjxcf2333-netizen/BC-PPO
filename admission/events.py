@@ -13,7 +13,7 @@ class Event:
     key: str
 
 
-def calendar(instance, horizon):
+def calendar(instance, horizon, release_delay=0):
     queue = EventQueue()
     queue.push(Event(horizon, "stop", ""))
     for i, sample in enumerate(instance.trace):
@@ -22,6 +22,8 @@ def calendar(instance, horizon):
     for r in instance.requests:
         queue.push(Event(exact(r.arrival_s), "arrival", r.request_id))
         queue.push(Event(exact(r.deadline_s), "deadline", r.request_id))
+        if release_delay and exact(r.arrival_s)+release_delay < exact(r.deadline_s):
+            queue.push(Event(exact(r.arrival_s)+release_delay, "release", r.request_id))
     while queue:
         batch = queue.pop_batch()
         time = batch[0].time
