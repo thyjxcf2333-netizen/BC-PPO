@@ -1,0 +1,21 @@
+purpose: synthetic_environment_checks_only
+seed: 42
+arrival_window_s: 12
+fixture_count: 6
+relative_deadline_s: 6
+decision_delay_s: 0
+node_execution: single_non_migrating_fifo
+transfer: independent_concurrent_full_rate_no_shared_queue
+deadline: deliver_then_expire
+resource_window: zero_to_max_of_window_and_last_deadline
+time: exact_decimal_rational
+synthetic_nodes:
+  - {node_id: D, role: device, effective_capacity_cycles_per_s: 4, reserved_capacity_cycles_per_s: 1, link_bytes_per_s: 8, latency_s: 0.25}
+  - {node_id: E, role: edge, effective_capacity_cycles_per_s: 7, reserved_capacity_cycles_per_s: 2, link_bytes_per_s: 12, latency_s: 0.125}
+  - {node_id: M, role: manager, effective_capacity_cycles_per_s: 100}
+# Exogenous hand-specified changes, not a learned or stochastic forecast.
+reports:
+  - {time_s: 0, device_cycles_per_s: 4, edge_cycles_per_s: 7, edge_reachable: true}
+  - {time_s: 3, device_cycles_per_s: 1, edge_cycles_per_s: 3, edge_reachable: true}
+  - {time_s: 5, device_cycles_per_s: 4, edge_cycles_per_s: 7, edge_reachable: false}
+  - {time_s: 7, device_cycles_per_s: 4, edge_cycles_per_s: 7, edge_reachable: true}

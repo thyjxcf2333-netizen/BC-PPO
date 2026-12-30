@@ -26,3 +26,7 @@ dist/
 !results/stage1/S0[01]/decision_metrics.csv
 !results/stage1/S0[01]/episode_metrics.csv
 !results/stage1/S00/gantt.svg
+!configs/admission/*.yaml
+!results/admission/**/*.json
+!results/admission/**/*.csv
+!results/admission/**/*.txt
