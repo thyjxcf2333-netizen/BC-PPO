@@ -1,0 +1,14 @@
+purpose: synthetic-online-gap-dev
+seed: 42
+namespace: 103
+# Equal weight across all cells. No adaptive screening.
+burst_spacing: [0.5, 1.5, 3]
+supply_amplitude: [0, 0.25, 0.8]
+initial_work: [16, 32]
+later_work: [8, 16]
+urgent_slack: [3, 5]
+signals: [0.5, 0.8]
+max_jobs: 6
+max_worlds: 16
+material_pp: 5
+high_pp: 10
