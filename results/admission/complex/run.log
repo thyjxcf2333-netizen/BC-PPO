@@ -1,0 +1,20 @@
+fit-main 12 of 48
+fit-main 24 of 48
+fit-main 36 of 48
+fit-main 48 of 48
+fit-main max local computation (ms) 16.220843
+holdout-main 12 of 48
+holdout-main 24 of 48
+holdout-main 36 of 48
+holdout-main 48 of 48
+holdout-main max local computation (ms) 15.282931999999999
+holdout-flat 12 of 48
+holdout-flat 24 of 48
+holdout-flat 36 of 48
+holdout-flat 48 of 48
+holdout-flat max local computation (ms) 15.250774000000002
+holdout-loose 12 of 48
+holdout-loose 24 of 48
+holdout-loose 36 of 48
+holdout-loose 48 of 48
+holdout-loose max local computation (ms) 16.418734

@@ -1,0 +1,48 @@
+fit-main 12 of 48
+fit-main 24 of 48
+fit-main 36 of 48
+fit-main 48 of 48
+fit-main max local computation (ms) 10.78013
+holdout-main 12 of 48
+holdout-main 24 of 48
+holdout-main 36 of 48
+holdout-main 48 of 48
+holdout-main max local computation (ms) 12.033928
+holdout-flat 12 of 48
+holdout-flat 24 of 48
+holdout-flat 36 of 48
+holdout-flat 48 of 48
+holdout-flat max local computation (ms) 10.893507000000001
+holdout-loose 12 of 48
+holdout-loose 24 of 48
+holdout-loose 36 of 48
+holdout-loose 48 of 48
+holdout-loose max local computation (ms) 11.386137000000002
+3 controls checked, no fit/holdout collisions, exact action loss identity verified
+{
+  "variant": "main",
+  "kind": "all",
+  "online": 0.7125833333333333,
+  "blind": 0.640625,
+  "offline": 0.7375,
+  "history": 0.07195833333333333,
+  "threshold": 0.4260416666666667,
+  "eft": 0.42812500000000003,
+  "greedy": 0.42812500000000003,
+  "best_rate": 0.42812500000000003,
+  "error": 0.2625,
+  "gap": 0.28445833333333337,
+  "signal": 0.69425,
+  "no_signal": 0.5947916666666666,
+  "fixed_gap": 0.2844583333333333,
+  "ge10": 48,
+  "cover": 1.0,
+  "capture": 0.9355500219715833,
+  "signal_accuracy": 0.9328140880306466,
+  "no_signal_accuracy": 0.8376550169109358,
+  "cells": 48,
+  "beat": 48,
+  "below": 0
+}
+VERIFIED
+AUDIT_VERIFIED

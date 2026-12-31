@@ -1,0 +1,183 @@
+{
+  "signal": {
+    "feature": "service",
+    "cut": 3.3319190751445085,
+    "left": {
+      "feature": "gain",
+      "cut": 0.5,
+      "left": {
+        "take": 0
+      },
+      "right": {
+        "take": 1
+      }
+    },
+    "right": {
+      "feature": "matching_marks",
+      "cut": 1.5,
+      "left": {
+        "feature": "old",
+        "cut": 0.5,
+        "left": {
+          "feature": "work",
+          "cut": 35.735,
+          "left": {
+            "feature": "work",
+            "cut": 32.49250000000001,
+            "left": {
+              "take": 1
+            },
+            "right": {
+              "take": 1
+            }
+          },
+          "right": {
+            "take": 0
+          }
+        },
+        "right": {
+          "feature": "work",
+          "cut": 19.2225,
+          "left": {
+            "feature": "service",
+            "cut": 5.8125,
+            "left": {
+              "take": 1
+            },
+            "right": {
+              "take": 1
+            }
+          },
+          "right": {
+            "feature": "service",
+            "cut": 6.912,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          }
+        }
+      },
+      "right": {
+        "feature": "old",
+        "cut": 0.5,
+        "left": {
+          "feature": "service",
+          "cut": 6.436999999999999,
+          "left": {
+            "feature": "work",
+            "cut": 28.302500000000002,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          },
+          "right": {
+            "feature": "work",
+            "cut": 21.985500000000002,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          }
+        },
+        "right": {
+          "take": 0
+        }
+      }
+    }
+  },
+  "no_signal": {
+    "feature": "service",
+    "cut": 3.3319190751445085,
+    "left": {
+      "feature": "gain",
+      "cut": 0.5,
+      "left": {
+        "take": 0
+      },
+      "right": {
+        "take": 1
+      }
+    },
+    "right": {
+      "feature": "old",
+      "cut": 0.5,
+      "left": {
+        "feature": "work",
+        "cut": 35.735,
+        "left": {
+          "feature": "service",
+          "cut": 7.2815,
+          "left": {
+            "feature": "work",
+            "cut": 20.61,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          },
+          "right": {
+            "take": 1
+          }
+        },
+        "right": {
+          "take": 0
+        }
+      },
+      "right": {
+        "feature": "work",
+        "cut": 19.2225,
+        "left": {
+          "feature": "service",
+          "cut": 5.8125,
+          "left": {
+            "take": 0
+          },
+          "right": {
+            "feature": "service",
+            "cut": 6.1555,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          }
+        },
+        "right": {
+          "feature": "work",
+          "cut": 21.3045,
+          "left": {
+            "feature": "service",
+            "cut": 6.491,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          },
+          "right": {
+            "feature": "work",
+            "cut": 32.475,
+            "left": {
+              "take": 0
+            },
+            "right": {
+              "take": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
