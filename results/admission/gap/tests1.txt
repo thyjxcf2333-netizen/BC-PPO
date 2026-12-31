@@ -1,0 +1,11 @@
+.................F...................................................... [ 63%]
+.........................................                                [100%]
+=================================== FAILURES ===================================
+_____________________ test_method_definitions_are_distinct _____________________
+tests/admission/test_gap.py:103: in test_method_definitions_are_distinct
+    assert any(r["threshold"] != r["eft"] for r in actions)
+E   assert False
+E    +  where False = any(<generator object test_method_definitions_are_distinct.<locals>.<genexpr> at 0x796747c6e180>)
+=========================== short test summary info ============================
+FAILED tests/admission/test_gap.py::test_method_definitions_are_distinct - as...
+1 failed, 112 passed in 8.62s
