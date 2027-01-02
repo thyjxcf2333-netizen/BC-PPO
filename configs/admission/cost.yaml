@@ -1,0 +1,9 @@
+purpose: opportunity-cost-dev
+seed: 42
+namespace: 108
+fit_sizes: [8, 16, 32, 48]
+draws: 5
+depth: 5
+min_cells: 3
+bootstrap: 10000
+material_pp: 1
