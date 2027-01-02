@@ -1,0 +1,32 @@
+fit 48 cells 19392 conditional pairs
+main 48 cells 19392 conditional pairs
+loose 48 cells 19392 conditional pairs
+fitted 8 0
+fitted 16 0
+fitted 32 0
+fitted 48 0
+fitted 8 1
+fitted 16 1
+fitted 32 1
+fitted 8 2
+fitted 16 2
+fitted 32 2
+fitted 8 3
+fitted 16 3
+fitted 32 3
+fitted 8 4
+fitted 16 4
+fitted 32 4
+main direct rate 0.6607 MAE 0.2751 early 0.6289 vs direct 0.000 [0.000,0.000]
+main split rate 0.6607 MAE 0.2749 early 0.6289 vs direct 0.000 [0.000,0.000]
+main residual rate 0.6607 MAE 0.2749 early 0.6289 vs direct 0.000 [0.000,0.000]
+main omega_only rate 0.6607 MAE 0.2749 early 0.6289 vs direct 0.000 [0.000,0.000]
+main raw_direct rate 0.6526 MAE 0.4294 early 0.6289 vs direct -0.812 [-1.519,-0.208]
+main no_history rate 0.5938 MAE 0.3712 early 0.8695 vs direct -6.698 [-8.708,-4.576]
+loose direct rate 0.7500 MAE 0.6347 early 1.5766 vs direct 0.000 [0.000,0.000]
+loose split rate 0.7500 MAE 0.6375 early 1.5766 vs direct 0.000 [0.000,0.000]
+loose residual rate 0.7500 MAE 0.6375 early 1.5766 vs direct 0.000 [0.000,0.000]
+loose omega_only rate 0.7500 MAE 0.6375 early 1.5766 vs direct 0.000 [0.000,0.000]
+loose raw_direct rate 0.7500 MAE 0.7854 early 1.5766 vs direct 0.000 [0.000,0.000]
+loose no_history rate 0.6250 MAE 0.6524 early 1.6138 vs direct -12.500 [-14.583,-10.208]
+Files scores/sha256.json and repeated/sha256.json differ
